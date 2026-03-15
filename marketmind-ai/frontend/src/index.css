@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-950 text-slate-50 antialiased;
+  background-image: radial-gradient(circle at top, rgba(56, 189, 248, 0.2), transparent 55%),
+    radial-gradient(circle at bottom, rgba(129, 140, 248, 0.18), transparent 55%);
+}
+
+.glass-panel {
+  @apply bg-slate-900/60 backdrop-blur-xl border border-slate-700/60 shadow-glass rounded-3xl;
+}
+
+.glass-chip {
+  @apply bg-slate-900/60 backdrop-blur-md border border-slate-700/70 rounded-full;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-sky-400 via-indigo-400 to-fuchsia-400 bg-clip-text text-transparent;
+}
+
